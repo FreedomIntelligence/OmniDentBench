@@ -49,22 +49,22 @@ window.ODB_DATA = {
   },
   team: [
     {
-      key: "059-junwen-wang",
-      category: "steering_chair",
-      sortOrder: 1,
-      nameZh: "王俊文",
-      nameEn: "Junwen Wang",
-      affiliationIds: [1, 2],
-      photo: "./images/team/team-059-junwen-wang.webp",
-    },
-    {
       key: "060-zuolin-jin",
       category: "steering_chair",
-      sortOrder: 2,
+      sortOrder: 1,
       nameZh: "金作林",
       nameEn: "Zuolin Jin",
       affiliationIds: [5],
       photo: "./images/team/team-060-zuolin-jin.webp",
+    },
+    {
+      key: "059-junwen-wang",
+      category: "steering_chair",
+      sortOrder: 2,
+      nameZh: "王俊文",
+      nameEn: "Junwen Wang",
+      affiliationIds: [1, 2],
+      photo: "./images/team/team-059-junwen-wang.webp",
     },
     {
       key: "061-benyou-wang",
